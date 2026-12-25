@@ -392,6 +392,7 @@ Rankings change every few weeks, so these are links to live leaderboards rather 
 - [Factory (Droids)](https://factory.ai) - Enterprise platform of coding agents called Droids that handle tasks across the terminal, IDE and team workflows.
 - [Google Antigravity](https://antigravity.google) - Google's agentic development platform, with a desktop app, CLI and SDK for running and supervising multiple coding agents.
 - [goose](https://github.com/aaif-goose/goose) - Open-source, extensible local agent for coding and automation tasks, governed by the Linux Foundation's Agentic AI Foundation. `open source`
+- [Kanban Pro](https://goodguyapps.com) - Kanban board that runs Claude Code, Codex and other coding agents from tickets stored as local Markdown files.
 - [Kilo Code](https://kilo.ai) - Open-source coding agent for VS Code, JetBrains, the web and the terminal that works with models from many providers. `open source`
 - [LoopTroop](https://github.com/looptroop-ai/LoopTroop) - Local open-source GUI that plans coding tickets with a multi-model council and runs them as isolated tasks with retry loops on OpenCode. `open source` `self-hosted`
 - [OpenCode](https://opencode.ai) - Open-source coding agent for the terminal, desktop and IDE that connects to models from any provider. `open source`
